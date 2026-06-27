@@ -1,0 +1,190 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Vulnerabilities — Mad Hatter Security</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,600;9..144,700&family=Space+Grotesk:wght@400;500;600;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body data-page="vuln">
+
+  <header class="site-header">
+    <div class="header-inner">
+      <a href="index.html" class="brand">
+        <img src="logo.png" alt="Mad Hatter Security" class="brand-logo">
+      </a>
+      <nav class="main-nav">
+        <a href="index.html">Home</a>
+        <a href="threat-intelligence.html">Threat Intelligence</a>
+        <a href="vulnerabilities.html" class="active">Vulnerabilities</a>
+        <a href="cyber-attacks.html">Cyber Attacks</a>
+        <a href="learn.html">Learn</a>
+      </nav>
+      <div class="header-actions">
+        <button class="icon-btn" aria-label="Search">
+          <svg viewBox="0 0 24 24" width="19" height="19" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="7"/><line x1="21" y1="21" x2="16.5" y2="16.5"/></svg>
+        </button>
+        <button class="btn-follow">Get Alerts</button>
+        <button class="icon-btn menu-btn" aria-label="Menu">
+          <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2"><line x1="3" y1="6" x2="21" y2="6"/><line x1="3" y1="12" x2="21" y2="12"/><line x1="3" y1="18" x2="21" y2="18"/></svg>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <div class="page-header reveal">
+    <span class="eyebrow">Vulnerabilities</span>
+    <h1>Every CVE worth your attention, scored and explained.</h1>
+    <p>Tracked, triaged, and written up the moment they matter — with exploit status, affected versions, and what to patch first.</p>
+  </div>
+
+  <div class="filter-bar reveal">
+    <input type="search" placeholder="Search by CVE ID, product, or vendor…">
+    <select>
+      <option>All Severities</option>
+      <option>Critical</option>
+      <option>High</option>
+      <option>Medium</option>
+      <option>Low</option>
+    </select>
+    <select>
+      <option>All Statuses</option>
+      <option>Exploited in the wild</option>
+      <option>PoC available</option>
+      <option>Patched</option>
+    </select>
+  </div>
+
+  <main class="layout">
+    <section class="post-grid" style="display:block;">
+      <div class="cve-list">
+
+        <div class="cve-row reveal">
+          <div>
+            <span class="cve-id">CVE-2026-11645</span>
+            <span class="cve-score">CVSS 9.8</span>
+          </div>
+          <div class="cve-body">
+            <span class="severity critical" style="margin-bottom:8px;">Critical · Exploited</span>
+            <h3><a href="#">Chrome V8 zero-day exploited in the wild — patch now</a></h3>
+            <p>A type-confusion bug in V8's JIT compiler allows remote code execution via a crafted web page. Active exploitation confirmed.</p>
+          </div>
+          <div class="cve-meta">Jun 19, 2026<br>Google Chrome</div>
+        </div>
+
+        <div class="cve-row reveal">
+          <div>
+            <span class="cve-id">CVE-2026-09812</span>
+            <span class="cve-score">CVSS 9.1</span>
+          </div>
+          <div class="cve-body">
+            <span class="severity critical" style="margin-bottom:8px;">Critical · RCE</span>
+            <h3><a href="#">Record Patch Tuesday: 206 flaws fixed, including three zero-days</a></h3>
+            <p>This month's update addresses a record number of vulnerabilities, with three under active exploitation and one critical RCE in a core service.</p>
+          </div>
+          <div class="cve-meta">Jun 19, 2026<br>Windows Server</div>
+        </div>
+
+        <div class="cve-row reveal">
+          <div>
+            <span class="cve-id">CVE-2026-07734</span>
+            <span class="cve-score">CVSS 8.6</span>
+          </div>
+          <div class="cve-body">
+            <span class="severity high" style="margin-bottom:8px;">High · Unauthenticated</span>
+            <h3><a href="#">Critical Splunk-style flaw lets attackers run code without authentication</a></h3>
+            <p>An unauthenticated deserialization flaw in a popular log management platform allows full remote code execution on the management node.</p>
+          </div>
+          <div class="cve-meta">Jun 18, 2026<br>Log Management Platform</div>
+        </div>
+
+        <div class="cve-row reveal">
+          <div>
+            <span class="cve-id">CVE-2026-04421</span>
+            <span class="cve-score">CVSS 7.9 · Unpatchable</span>
+          </div>
+          <div class="cve-body">
+            <span class="severity high" style="margin-bottom:8px;">High · Hardware</span>
+            <h3><a href="#">'usbliter8' breaks Apple A12 and A13 Secure Boot ROM chain</a></h3>
+            <p>A boot-ROM exploit achieves arbitrary code execution at the hardware root of trust. Because the flaw lives in silicon, no software patch can fully close it.</p>
+          </div>
+          <div class="cve-meta">Jun 19, 2026<br>Apple A12 / A13 SoC</div>
+        </div>
+
+        <div class="cve-row reveal">
+          <div>
+            <span class="cve-id">CVE-2026-15290</span>
+            <span class="cve-score">CVSS 6.4</span>
+          </div>
+          <div class="cve-body">
+            <span class="severity medium" style="margin-bottom:8px;">Medium · PoC available</span>
+            <h3><a href="#">AutoJack flaw lets a web page hijack an AI browsing agent</a></h3>
+            <p>A prompt-injection chain embedded in page content can redirect an autonomous browsing agent into executing code on the host machine.</p>
+          </div>
+          <div class="cve-meta">Jun 19, 2026<br>AI Browsing Agents</div>
+        </div>
+
+        <div class="cve-row reveal">
+          <div>
+            <span class="cve-id">CVE-2026-02218</span>
+            <span class="cve-score">CVSS 4.2</span>
+          </div>
+          <div class="cve-body">
+            <span class="severity low" style="margin-bottom:8px;">Low · Patched</span>
+            <h3><a href="#">Minor information disclosure fixed in popular CMS plugin</a></h3>
+            <p>A low-severity flaw allowed limited metadata disclosure under specific misconfigurations. A patch is available and adoption is now over 80%.</p>
+          </div>
+          <div class="cve-meta">Jun 9, 2026<br>WordPress Plugin</div>
+        </div>
+
+      </div>
+      <button class="load-more" style="display:block; margin-top:24px;">Load More CVEs</button>
+    </section>
+
+    <aside class="sidebar">
+      <div class="widget about-widget reveal">
+        <img src="logo.png" alt="Mad Hatter" class="widget-logo">
+        <p>Every vulnerability report cross-checked against vendor advisories and exploit telemetry before it's published.</p>
+        <button class="btn-follow full-width">Get Alerts</button>
+      </div>
+
+      <div class="widget reveal">
+        <h3 class="widget-heading">This Week's Severity Mix</h3>
+        <div style="display:flex; flex-direction:column; gap:10px;">
+          <div style="display:flex; justify-content:space-between; align-items:center;">
+            <span class="severity critical">Critical</span><span style="font-family:var(--font-ui); font-size:13px; color:var(--ink-faint);">14</span>
+          </div>
+          <div style="display:flex; justify-content:space-between; align-items:center;">
+            <span class="severity high">High</span><span style="font-family:var(--font-ui); font-size:13px; color:var(--ink-faint);">38</span>
+          </div>
+          <div style="display:flex; justify-content:space-between; align-items:center;">
+            <span class="severity medium">Medium</span><span style="font-family:var(--font-ui); font-size:13px; color:var(--ink-faint);">61</span>
+          </div>
+          <div style="display:flex; justify-content:space-between; align-items:center;">
+            <span class="severity low">Low</span><span style="font-family:var(--font-ui); font-size:13px; color:var(--ink-faint);">22</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="widget newsletter-widget reveal">
+        <h3 class="widget-heading">Patch Priority Alerts</h3>
+        <p>Critical CVEs, sent the moment exploitation is confirmed.</p>
+        <form class="newsletter-form" onsubmit="return false;">
+          <input type="email" placeholder="your@email.com" required>
+          <button type="submit">Subscribe</button>
+        </form>
+      </div>
+    </aside>
+  </main>
+
+  <footer class="site-footer">
+    <img src="logo.png" alt="Mad Hatter" class="footer-logo">
+    <p>© 2026 the-madhatter.com — Security research worth losing your head over.</p>
+  </footer>
+
+<script src="script.js"></script>
+</body>
+</html>

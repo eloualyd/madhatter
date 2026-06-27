@@ -1,0 +1,197 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Threat Intelligence — Mad Hatter Security</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,600;9..144,700&family=Space+Grotesk:wght@400;500;600;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body data-page="ti">
+
+  <header class="site-header">
+    <div class="header-inner">
+      <a href="index.html" class="brand">
+        <img src="logo.png" alt="Mad Hatter Security" class="brand-logo">
+      </a>
+      <nav class="main-nav">
+        <a href="index.html">Home</a>
+        <a href="threat-intelligence.html" class="active">Threat Intelligence</a>
+        <a href="vulnerabilities.html">Vulnerabilities</a>
+        <a href="cyber-attacks.html">Cyber Attacks</a>
+        <a href="learn.html">Learn</a>
+      </nav>
+      <div class="header-actions">
+        <button class="icon-btn" aria-label="Search">
+          <svg viewBox="0 0 24 24" width="19" height="19" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="7"/><line x1="21" y1="21" x2="16.5" y2="16.5"/></svg>
+        </button>
+        <button class="btn-follow">Get Alerts</button>
+        <button class="icon-btn menu-btn" aria-label="Menu">
+          <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2"><line x1="3" y1="6" x2="21" y2="6"/><line x1="3" y1="12" x2="21" y2="12"/><line x1="3" y1="18" x2="21" y2="18"/></svg>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <div class="page-header reveal">
+    <span class="eyebrow">Threat Intelligence</span>
+    <h1>Know who's behind the attack before it reaches you.</h1>
+    <p>Profiles, TTPs, and IOCs on the threat actor groups and ransomware operations our analysts track in the wild — updated as campaigns evolve.</p>
+  </div>
+
+  <div class="filter-bar reveal">
+    <input type="search" placeholder="Search threat actors, malware families, campaigns…">
+    <select>
+      <option>All Regions</option>
+      <option>North America</option>
+      <option>Europe</option>
+      <option>Asia-Pacific</option>
+    </select>
+    <select>
+      <option>All Motivations</option>
+      <option>Financial</option>
+      <option>Espionage</option>
+      <option>Hacktivism</option>
+    </select>
+  </div>
+
+  <main class="layout">
+    <section class="post-grid">
+
+      <article class="post-card reveal">
+        <div class="post-thumb thumb-a">
+          <span class="severity critical" style="position:absolute; top:14px; right:14px;">Active</span>
+          <span class="post-card-tag">Ransomware</span>
+        </div>
+        <div class="post-card-body">
+          <h2><a href="#">RabbitHole: the RaaS operation built to blind your EDR first</a></h2>
+          <p>RabbitHole's affiliate toolkit now ships with a framework targeting 400 distinct security and monitoring processes before payload execution.</p>
+          <div class="post-card-meta">
+            <span>🎩 Mad Hatter Research</span><span class="sep">·</span><span>Jun 19, 2026</span><span class="sep">·</span><span>8 min</span>
+          </div>
+        </div>
+      </article>
+
+      <article class="post-card reveal">
+        <div class="post-thumb thumb-b">
+          <span class="severity high" style="position:absolute; top:14px; right:14px;">Espionage</span>
+          <span class="post-card-tag">Nation-State</span>
+        </div>
+        <div class="post-card-body">
+          <h2><a href="#">QueenOfHearts infrastructure dismantled in multinational takedown</a></h2>
+          <p>Operation Looking Glass disrupted command-and-control servers across three countries and cleaned 14,971 compromised WordPress sites.</p>
+          <div class="post-card-meta">
+            <span>🎩 Mad Hatter Research</span><span class="sep">·</span><span>Jun 19, 2026</span><span class="sep">·</span><span>6 min</span>
+          </div>
+        </div>
+      </article>
+
+      <article class="post-card reveal">
+        <div class="post-thumb thumb-d">
+          <span class="severity medium" style="position:absolute; top:14px; right:14px;">Financial</span>
+          <span class="post-card-tag">Cybercrime</span>
+        </div>
+        <div class="post-card-body">
+          <h2><a href="#">CheshireCat phishing kit now sold as a subscription on dark web forums</a></h2>
+          <p>A breakdown of the templates, hosting infrastructure, and evasion tricks behind one of the most-cloned phishing kits this quarter.</p>
+          <div class="post-card-meta">
+            <span>🎩 Mad Hatter Research</span><span class="sep">·</span><span>Jun 16, 2026</span><span class="sep">·</span><span>5 min</span>
+          </div>
+        </div>
+      </article>
+
+      <article class="post-card reveal">
+        <div class="post-thumb thumb-e">
+          <span class="severity high" style="position:absolute; top:14px; right:14px;">Active</span>
+          <span class="post-card-tag">Supply Chain</span>
+        </div>
+        <div class="post-card-body">
+          <h2><a href="#">TeaParty Loader resurfaces in three compromised npm packages</a></h2>
+          <p>A known credential-stealing loader has reappeared inside typosquatted packages downloaded over 40,000 times before takedown.</p>
+          <div class="post-card-meta">
+            <span>🎩 Mad Hatter Research</span><span class="sep">·</span><span>Jun 14, 2026</span><span class="sep">·</span><span>4 min</span>
+          </div>
+        </div>
+      </article>
+
+      <article class="post-card reveal">
+        <div class="post-thumb thumb-f">
+          <span class="severity info" style="position:absolute; top:14px; right:14px;">Monitoring</span>
+          <span class="post-card-tag">Hacktivism</span>
+        </div>
+        <div class="post-card-body">
+          <h2><a href="#">WhiteRabbit collective claims responsibility for regional outages</a></h2>
+          <p>Claims remain unverified, but DDoS patterns match infrastructure previously linked to the group's earlier campaigns.</p>
+          <div class="post-card-meta">
+            <span>🎩 Mad Hatter Research</span><span class="sep">·</span><span>Jun 11, 2026</span><span class="sep">·</span><span>3 min</span>
+          </div>
+        </div>
+      </article>
+
+      <article class="post-card reveal">
+        <div class="post-thumb thumb-c">
+          <span class="severity low" style="position:absolute; top:14px; right:14px;">Contained</span>
+          <span class="post-card-tag">Insider Risk</span>
+        </div>
+        <div class="post-card-body">
+          <h2><a href="#">Inside an insider-threat case study: what the access logs actually showed</a></h2>
+          <p>A walkthrough of how anomalous access patterns surfaced weeks before the exfiltration attempt — and what caught it in time.</p>
+          <div class="post-card-meta">
+            <span>🎩 Mad Hatter Research</span><span class="sep">·</span><span>Jun 8, 2026</span><span class="sep">·</span><span>9 min</span>
+          </div>
+        </div>
+      </article>
+
+      <button class="load-more">Load More Reports</button>
+    </section>
+
+    <aside class="sidebar">
+      <div class="widget about-widget reveal">
+        <img src="logo.png" alt="Mad Hatter" class="widget-logo">
+        <p>Real-time tracking of the actors, campaigns, and infrastructure behind the headlines.</p>
+        <button class="btn-follow full-width">Get Alerts</button>
+      </div>
+
+      <div class="widget reveal">
+        <h3 class="widget-heading">Most Tracked Actors</h3>
+        <ol class="trending-list">
+          <li><a href="#">RabbitHole (Ransomware)</a></li>
+          <li><a href="#">QueenOfHearts (Nation-State)</a></li>
+          <li><a href="#">CheshireCat (Cybercrime)</a></li>
+          <li><a href="#">WhiteRabbit (Hacktivism)</a></li>
+        </ol>
+      </div>
+
+      <div class="widget newsletter-widget reveal">
+        <h3 class="widget-heading">Weekly Threat Digest</h3>
+        <p>The campaigns and IOCs that mattered, delivered every Monday.</p>
+        <form class="newsletter-form" onsubmit="return false;">
+          <input type="email" placeholder="your@email.com" required>
+          <button type="submit">Subscribe</button>
+        </form>
+      </div>
+
+      <div class="widget reveal">
+        <h3 class="widget-heading">Browse by Motivation</h3>
+        <div class="tag-cloud">
+          <a href="#">Ransomware</a>
+          <a href="#">Espionage</a>
+          <a href="#">Cybercrime</a>
+          <a href="#">Hacktivism</a>
+          <a href="#">Insider Risk</a>
+          <a href="#">Supply Chain</a>
+        </div>
+      </div>
+    </aside>
+  </main>
+
+  <footer class="site-footer">
+    <img src="logo.png" alt="Mad Hatter" class="footer-logo">
+    <p>© 2026 the-madhatter.com — Security research worth losing your head over.</p>
+  </footer>
+
+<script src="script.js"></script>
+</body>
+</html>
